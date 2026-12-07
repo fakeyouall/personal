@@ -9,7 +9,7 @@ LUCI_DEPENDS:= \
 	+sing-box \
 	+firewall4 \
 	+kmod-nft-tproxy \
-	+ucode-mod-digest
+	+ucode-mod-digest \
     +ucode-mod-math
 
 define Package/luci-app-homeproxy/conffiles
